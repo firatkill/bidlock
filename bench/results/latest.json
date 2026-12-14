@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "date": "2026-11-07",
-  "commit": "8b957bce45d85cca6bfdd04b774657092f04b87d",
+  "date": "2026-12-14",
+  "commit": "d687b46e92ebc63577305914fe20161ec18ebc0d",
   "runner": {
     "os": "Linux",
     "cpus": 4,
-    "cpu_model": "AMD EPYC 7763 64-Core Processor",
-    "memory_gb": 15.608444213867188
+    "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "memory_gb": 15.607467651367188
   },
   "config": {
     "vus": 500,
@@ -14,7 +14,7 @@
     "ramp_up_s": 10,
     "ip_model": "per-vu-forwarded",
     "db_pool_max": 20,
-    "postgres": "17.11 (Debian 17.11-1.pgdg13+2)",
+    "postgres": "17.12 (Debian 17.12-1.pgdg13+1)",
     "auction": {
       "duration_s": 45,
       "snipe_window_s": 10,
@@ -23,29 +23,29 @@
     }
   },
   "requests": {
-    "bids": 28925,
-    "replays": 1496,
-    "rps": 463.75149604759605
+    "bids": 28670,
+    "replays": 1432,
+    "rps": 457.4650474949791
   },
   "outcomes": {
-    "accepted": 245,
-    "BID_TOO_LOW": 28180,
-    "ALREADY_LEADING": 0,
+    "accepted": 227,
+    "BID_TOO_LOW": 27939,
+    "ALREADY_LEADING": 4,
     "AUCTION_CLOSED": 500,
     "RATE_LIMITED": 0,
     "OTHER": 0
   },
   "unexpected_error_rate": 0,
   "latency_ms": {
-    "p50": 124.513512,
-    "p90": 223.3463542,
-    "p95": 269.233384,
-    "p99": 329.68857431999925,
-    "max": 368.681675
+    "p50": 126.0888205,
+    "p90": 234.9529205,
+    "p95": 262.1759471,
+    "p99": 318.23159616,
+    "max": 355.548027
   },
   "auction": {
     "final_price": 2450000,
-    "bid_count": 229,
+    "bid_count": 216,
     "extension_count": 20,
     "status": "closed"
   },
